@@ -1,6 +1,8 @@
 {
   "name": "runway",
-  "owner": { "name": "Krzysztof Kicinger" },
+  "owner": {
+    "name": "Krzysztof Kicinger"
+  },
   "description": "One marketplace that serves Claude Code plugins owned by other repositories",
   "plugins": [
     {
@@ -12,6 +14,11 @@
         "ref": "main"
       },
       "description": "Standards, guardrails and recipes for building Triplake microservices on the Triplake SDK (served from triplake-sdk main; skills are sdk:<skill>)"
+    },
+    {
+      "name": "business-analyst",
+      "source": "./plugins/business-analyst",
+      "description": "Role plugin (PoC): a business analyst agent that analyses an existing Jira ticket for gaps, questions and readiness"
     }
   ]
 }

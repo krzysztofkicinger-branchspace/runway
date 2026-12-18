@@ -7,6 +7,7 @@ Also a Claude Code plugin marketplace, `runway`. It owns no plugins: each entry 
 | Plugin | Home | Ref | Skills |
 |---|---|---|---|
 | `sdk` | `Branchspace-Limited/triplake-sdk`, `plugins/triplake-sdk` | `main` | `sdk:*` |
+| `business-analyst` | this repo, `plugins/business-analyst` | this repo | agent `business-analyst`, skill `business-analyst:analyze-ticket` (PoC: analyse an existing Jira ticket) |
 
 ```bash
 claude plugin marketplace add krzysztofkicinger-branchspace/runway

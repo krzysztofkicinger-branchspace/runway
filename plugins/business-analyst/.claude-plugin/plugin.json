@@ -1,0 +1,6 @@
+{
+  "name": "business-analyst",
+  "description": "Role plugin (PoC): a business analyst agent that analyses an existing Jira ticket for gaps, questions and readiness",
+  "author": { "name": "Branchspace" },
+  "repository": "https://github.com/krzysztofkicinger-branchspace/runway"
+}
