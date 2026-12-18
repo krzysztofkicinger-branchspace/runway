@@ -15,4 +15,4 @@ claude plugin install sdk@runway
 
 - Name an entry after the plugin's own `plugin.json` name, so `sdk@runway` and `sdk:overview` agree.
 - The SDK plugin carries a `version`; changes on the SDK's `main` reach users when it is bumped.
-- Cloning uses your git credentials over HTTPS. For SSH, run `gh auth setup-git`.
+- Entries use SSH URLs (`git@github.com:...`) because the source repositories are private: cloning uses your SSH key, so you need SSH access to GitHub.
