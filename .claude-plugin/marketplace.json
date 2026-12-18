@@ -7,7 +7,7 @@
       "name": "sdk",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/Branchspace-Limited/triplake-sdk.git",
+        "url": "git@github.com:Branchspace-Limited/triplake-sdk.git",
         "path": "plugins/triplake-sdk",
         "ref": "main"
       },
